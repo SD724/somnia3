@@ -1,0 +1,5 @@
+Decentralization
+Blockchain eliminates the need for central authorities by distributing data across a network of nodes. This decentralization:
+- Reduces single points of failure
+- Prevents monopoly control
+- Increases system resilience
